@@ -13,9 +13,6 @@ $brand_name    = get_theme_mod( 'summit_brand_name', 'SUMMIT TRAVELS' );
 $brand_tagline = get_theme_mod( 'summit_brand_tagline', 'Explore More · Experience The World' );
 $phone_display = get_theme_mod( 'summit_phone_display', '+971 58 912 8891' );
 $phone_tel     = preg_replace( '/[^\d+]/', '', (string) $phone_display );
-$email_address = get_theme_mod( 'summit_email', 'Morlamarckelly6@gmail.com' );
-$licence_no    = get_theme_mod( 'summit_licence_no', 'CN-6894647' );
-$address_short = get_theme_mod( 'summit_address_short', 'Al Danah, Abu Dhabi Office' );
 $logo_fallback = get_template_directory_uri() . '/assets/images/summit-logo.png';
 ?>
 <!DOCTYPE html>
@@ -66,26 +63,6 @@ $logo_fallback = get_template_directory_uri() . '/assets/images/summit-logo.png'
       </nav>
     </div>
   </dialog>
-
-  <!-- TOP UTILITY BAR -->
-  <div class="top-utility-bar">
-    <div class="container utility-inner">
-      <div class="utility-badge">
-        <span class="utility-dot" aria-hidden="true"></span>
-        <span><?php echo esc_html( sprintf( 'Abu Dhabi Licensed Travel Agency (%s) · %s', $licence_no, $address_short ) ); ?></span>
-      </div>
-      <div class="utility-links">
-        <a href="<?php echo esc_url( 'tel:' . $phone_tel ); ?>">
-          <?php echo summit_travels_icon_svg( 'phone', 14 ); ?>
-          <span><?php echo esc_html( $phone_display ); ?></span>
-        </a>
-        <a href="<?php echo esc_url( 'mailto:' . $email_address ); ?>">
-          <?php echo summit_travels_icon_svg( 'mail', 14 ); ?>
-          <span><?php echo esc_html( $email_address ); ?></span>
-        </a>
-      </div>
-    </div>
-  </div>
 
   <!-- SITE HEADER -->
   <header class="site-header">

@@ -268,59 +268,8 @@ textarea {
 }
 
 /* ==========================================================================
-   TOP BAR & HEADER NAVIGATION
+   HEADER NAVIGATION
    ========================================================================== */
-
-.top-utility-bar {
-  background-color: var(--navy-950);
-  color: var(--text-light);
-  font-size: 0.8125rem;
-  padding-block: 0.5rem;
-  border-block-end: 1px solid rgba(255, 255, 255, 0.08);
-}
-
-.utility-inner {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 0.5rem 1.25rem;
-}
-
-.utility-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.45rem;
-  color: #D7E3F5;
-}
-
-.utility-dot {
-  inline-size: 7px;
-  block-size: 7px;
-  border-radius: 50%;
-  background-color: var(--gold-400);
-  flex-shrink: 0;
-}
-
-.utility-links {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 1rem;
-}
-
-.utility-links a {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  color: #FFFFFF;
-  font-weight: 500;
-  transition: color 0.15s ease;
-}
-
-.utility-links a:hover {
-  color: var(--gold-400);
-}
 
 .site-header {
   position: sticky;
