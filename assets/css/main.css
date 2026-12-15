@@ -1546,7 +1546,21 @@ textarea {
   font-weight: 700;
   font-size: 0.9rem;
   box-shadow: 0 10px 26px rgba(18, 140, 74, 0.38);
-  transition: transform 0.18s ease, background-color 0.18s ease;
+  transition: transform 0.22s ease, opacity 0.22s ease, visibility 0.22s ease, background-color 0.18s ease;
+}
+
+body.has-hero-fab .floating-whatsapp:not(.is-visible) {
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translateY(14px);
+}
+
+body.has-hero-fab .floating-whatsapp.is-visible {
+  opacity: 1;
+  visibility: visible;
+  pointer-events: auto;
+  transform: translateY(0);
 }
 
 .floating-whatsapp svg {

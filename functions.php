@@ -59,21 +59,21 @@ function summit_travels_enqueue_assets() {
 		'summit-travels-main',
 		get_template_directory_uri() . '/assets/css/main.css',
 		array( 'summit-travels-fonts' ),
-		'1.0.0'
+		'1.0.1'
 	);
 
 	wp_enqueue_style(
 		'summit-travels-style',
 		get_stylesheet_uri(),
 		array( 'summit-travels-main' ),
-		'1.0.0'
+		'1.0.1'
 	);
 
 	wp_enqueue_script(
 		'summit-travels-js',
 		get_template_directory_uri() . '/assets/js/main.js',
 		array(),
-		'1.0.0',
+		'1.0.1',
 		true
 	);
 

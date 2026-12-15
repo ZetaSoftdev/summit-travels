@@ -11,15 +11,28 @@ document.addEventListener('DOMContentLoaded', () => {
   const buildWhatsAppUrl = (text) =>
     `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
 
-  // 1. Sticky Header Shadow
+  // 1. Sticky Header Shadow & Scroll-Aware Floating WhatsApp Button
   const header = document.querySelector('.site-header');
-  if (header) {
-    const syncHeader = () => {
-      header.classList.toggle('scrolled', window.scrollY > 36);
-    };
-    window.addEventListener('scroll', syncHeader, { passive: true });
-    syncHeader();
+  const heroSection = document.querySelector('.hero');
+  const floatingWhatsApp = document.querySelector('.floating-whatsapp');
+
+  if (floatingWhatsApp && heroSection) {
+    document.body.classList.add('has-hero-fab');
   }
+
+  const syncScrollUI = () => {
+    if (header) {
+      header.classList.toggle('scrolled', window.scrollY > 36);
+    }
+    if (floatingWhatsApp && heroSection) {
+      const revealAt = Math.max(320, heroSection.offsetHeight - 280);
+      floatingWhatsApp.classList.toggle('is-visible', window.scrollY >= revealAt);
+    }
+  };
+
+  window.addEventListener('scroll', syncScrollUI, { passive: true });
+  window.addEventListener('resize', syncScrollUI, { passive: true });
+  syncScrollUI();
 
   // 2. Mobile Navigation Drawer (<dialog> + scroll snap + IntersectionObserver)
   const drawer = document.getElementById('drawer');
