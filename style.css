@@ -1,0 +1,35 @@
+/*
+Theme Name: Summit Travels
+Theme URI: https://summittravelsuae.com/
+Author: ZetaSoft
+Author URI: https://zetasoft.dev/
+Description: Custom WordPress theme for Summit Travels - L.L.C - S.P.C (Abu Dhabi, UAE). Covers air tickets, UAE tourist visas, A2A and B2B visa changes, holiday packages from Dubai, and UAE city tours with built-in Customizer controls and a unified Travel Services post type.
+Version: 1.0.0
+Requires at least: 6.0
+Tested up to: 6.7
+Requires PHP: 7.4
+Text Domain: summit-travels
+Tags: custom-theme, travel-agency, tourism, flights, visas, responsive-layout, seo-friendly
+*/
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: #FFFFFF;
+  color: #0D1B36;
+  line-height: 1.6;
+  overflow-x: clip;
+}

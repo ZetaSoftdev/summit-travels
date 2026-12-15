@@ -5,7 +5,8 @@
  */
 
 document.addEventListener('DOMContentLoaded', () => {
-  const WHATSAPP_NUMBER = '971589128891';
+  const rawWhatsApp = (window.summitTravelsConfig && window.summitTravelsConfig.whatsappNumber) || '971589128891';
+  const WHATSAPP_NUMBER = String(rawWhatsApp).replace(/\D+/g, '') || '971589128891';
 
   const buildWhatsAppUrl = (text) =>
     `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`;
