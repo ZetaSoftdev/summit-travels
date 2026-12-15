@@ -644,10 +644,23 @@ textarea {
 }
 
 .hero-cta-row {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: 1fr;
   gap: 0.85rem;
   margin-block-start: 1.65rem;
+}
+
+.hero-cta-row .btn {
+  inline-size: 100%;
+}
+
+@media (min-width: 520px) {
+  .hero-cta-row {
+    inline-size: fit-content;
+    grid-template-columns: none;
+    grid-auto-flow: column;
+    grid-auto-columns: 1fr;
+  }
 }
 
 .hero-trust-row {
