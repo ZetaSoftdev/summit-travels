@@ -103,6 +103,16 @@ document.addEventListener('DOMContentLoaded', () => {
       heading: 'Flight Ticket Inquiry',
       sub: 'Philippines to Dubai/Abu Dhabi & global air ticket quotes.',
       fields: `
+        <div class="trip-toggle" role="radiogroup" aria-label="Trip type">
+          <label class="trip-option">
+            <input type="radio" name="tripType" value="Round Trip" checked>
+            <span>Round Trip</span>
+          </label>
+          <label class="trip-option">
+            <input type="radio" name="tripType" value="One Way">
+            <span>One Way</span>
+          </label>
+        </div>
         <div class="form-row-2">
           <div class="field">
             <label for="inq-from">Departure City</label>
@@ -122,10 +132,9 @@ document.addEventListener('DOMContentLoaded', () => {
             <span class="field-error" aria-live="polite"></span>
           </div>
           <div class="field">
-            <label for="inq-detail">Trip Type / Airline</label>
-            <select id="inq-detail" name="detail">
-              <option value="Round Trip">Round Trip</option>
-              <option value="One Way">One Way</option>
+            <label for="inq-airline">Preferred Airline</label>
+            <select id="inq-airline" name="airline">
+              <option value="Any Airline">Any Airline</option>
               <option value="Emirates">Emirates</option>
               <option value="Cebu Pacific">Cebu Pacific</option>
               <option value="Etihad Airways">Etihad Airways</option>
@@ -135,7 +144,7 @@ document.addEventListener('DOMContentLoaded', () => {
         </div>
       `,
       summarize: (data) =>
-        `Hello Summit Travels! I would like an air ticket quote.\n- Route: ${data.get('from')} to ${data.get('to')}\n- Travel Date: ${data.get('date')}\n- Preference: ${data.get('detail')}\n- Name: ${data.get('name')}\n- Phone: ${data.get('phone')}`
+        `Hello Summit Travels! I would like an air ticket quote.\n- Trip Type: ${data.get('tripType') || 'Round Trip'}\n- Route: ${data.get('from')} to ${data.get('to')}\n- Travel Date: ${data.get('date')}\n- Airline: ${data.get('airline')}\n- Name: ${data.get('name')}\n- Phone: ${data.get('phone')}`
     },
     visa: {
       heading: 'UAE Visa & Visa Change',
